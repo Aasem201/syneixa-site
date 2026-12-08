@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syneixa | AI customer service for restaurants</title>
+<meta name="description" content="Syneixa is an Egyptian software company. Syneixa SmartChat is an AI assistant that answers restaurant customers on Messenger, Instagram and WhatsApp, takes orders and supports optional online payment.">
+<link rel="alternate" hreflang="ar" href="https://syneixa.com/">
+<link rel="alternate" hreflang="en" href="https://syneixa.com/en/">
+<style>
+  :root { --bg:#ffffff; --fg:#1b1f24; --muted:#5b6672; --brand:#0f6b5c; --card:#f5f7f8; --line:#e1e6ea; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1417; --fg:#e9eef2; --muted:#9aa7b2; --brand:#3fbf9f; --card:#161d22; --line:#26323a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.7; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 28px 0 8px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .logo { font-weight:800; font-size:1.4rem; color:var(--brand); }
+  .hero { padding: 36px 0 20px; }
+  h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height:1.25; margin:0 0 12px; }
+  p.lead { font-size:1.1rem; color:var(--muted); margin:0 0 20px; max-width: 680px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:14px; margin: 16px 0 8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .card h3 { margin:0 0 6px; font-size:1.05rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  section { padding: 26px 0; border-top: 1px solid var(--line); }
+  h2 { font-size:1.35rem; margin:0 0 10px; }
+  ol.flow { padding-left: 20px; margin: 8px 0; }
+  ol.flow li { margin: 6px 0; }
+  a { color: var(--brand); }
+  .btn { display:inline-block; padding:10px 18px; border-radius:10px; font-weight:700; text-decoration:none; border:1px solid var(--brand); color:var(--brand); }
+  .btn.primary { background:var(--brand); color:#ffffff; }
+  @media (prefers-color-scheme: dark) { .btn.primary { color:#0f1417; } }
+  .cta { display:flex; flex-wrap:wrap; gap:10px; margin: 6px 0 18px; }
+  .facts li { margin: 6px 0; }
+  footer { padding: 24px 0 40px; color: var(--muted); font-size:.9rem; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Syneixa</div>
+    <a class="btn" href="/">العربية</a>
+  </header>
+
+  <div class="hero">
+    <h1>An AI assistant that serves restaurant customers on Messenger, Instagram and WhatsApp</h1>
+    <p class="lead">Syneixa SmartChat answers customers in Egyptian Arabic, shows the live menu and prices, takes and confirms orders, logs complaints, and hands the conversation to a human whenever the customer asks. Restaurants manage everything from one dashboard.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://app.syneixa.com/register/">Start a free trial</a>
+      <a class="btn" href="#contact">Contact us</a>
+    </div>
+  </div>
+
+  <section id="product">
+    <h2>What the product does</h2>
+    <div class="grid">
+      <div class="card"><h3>Conversations in one inbox</h3><p>Messenger, Instagram and WhatsApp messages arrive in a single screen, with the assistant's replies visible and the option for staff to take over at any time.</p></div>
+      <div class="card"><h3>Orders, step by step</h3><p>The assistant collects items, address and phone number, shows a full summary with delivery fee and total, and records the order only after the customer confirms.</p></div>
+      <div class="card"><h3>Menu, offers and branches</h3><p>Live menu with sizes, options, offers, opening hours, multiple branches and delivery zones with per-zone fees, managed by the restaurant.</p></div>
+      <div class="card"><h3>Complaints and ratings</h3><p>Complaints are logged and the restaurant is notified immediately. Customers can rate the order afterwards.</p></div>
+      <div class="card"><h3>Official public page</h3><p>Each restaurant can publish a view-only page with its menu and prices, hours, delivery areas, payment methods, delivery policy, refund policy, terms and contact details.</p></div>
+      <div class="card"><h3>Works across Egypt</h3><p>A restaurant can register from any governorate and define its own delivery areas, or accept orders without delivery.</p></div>
+    </div>
+  </section>
+
+  <section id="payments">
+    <h2>Optional online payment</h2>
+    <p>Online payment is optional and is enabled per restaurant. The restaurant connects <strong>its own account</strong> with a licensed payment provider, so funds are settled directly to the restaurant by that provider. Syneixa never receives, holds or stores card data: the customer pays on the provider's hosted payment page.</p>
+    <ol class="flow">
+      <li>After the customer confirms the order summary, the assistant asks, as the last step: pay online or cash on delivery.</li>
+      <li>If the customer chooses online payment, the order amount is calculated by our servers from the menu (the customer cannot change it) and a secure payment link is created with the provider.</li>
+      <li>The order is recorded only after the provider confirms the payment through a signed webhook, and its paid amount is checked against the order total.</li>
+      <li>The restaurant receives the order marked as paid. If a payment cannot be matched or the order can no longer be fulfilled, it is flagged for review and refunded through the provider.</li>
+      <li>If the customer never pays, no order is created and the link expires.</li>
+    </ol>
+    <p>Payment providers supported by our integration layer: Paymob, Kashier, Fawry, XPay and EasyKash. Our refund and delivery policies are published for every restaurant on its public page and on this website: <a href="/terms/">Terms</a>, <a href="/refund/">Refund &amp; Exchange Policy</a>, <a href="/privacy/">Privacy Policy</a>.</p>
+  </section>
+
+  <section id="security">
+    <h2>Security and data handling</h2>
+    <ul>
+      <li>Each restaurant's data is isolated at the database level (row-level security); staff only see their own business and branch.</li>
+      <li>Payment provider credentials are stored server-side and are never exposed to the browser or to the assistant.</li>
+      <li>Payment confirmations are accepted only through signed webhooks with a secret unique to each restaurant.</li>
+      <li>Customers' personal data is used only to serve the restaurant's orders. Data deletion requests are handled through our <a href="/data-deletion/">data deletion page</a>.</li>
+    </ul>
+  </section>
+
+  <section id="integrations">
+    <h2>Integrations with POS systems</h2>
+    <p>Restaurants that run a cashier / POS system can receive online orders directly in it. We are building connectors on top of the POS providers' official APIs (menu synchronisation, order injection, order status and payment status), starting with leading systems in the Egyptian market. We also offer our own Windows cashier software, Syneixa POS, sold separately.</p>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="grid">
+      <div class="card"><h3>Free trial</h3><p>7 days and 300 messages, no card required.</p></div>
+      <div class="card"><h3>Monthly plans</h3><p>3,000 or 8,000 messages per month, from <strong>EGP 1,000 per month</strong>. Longer terms (3, 6 or 12 months) cost less per month. No automatic renewal.</p></div>
+      <div class="card"><h3>Custom plans</h3><p>Larger businesses can get a plan with an agreed message volume and price.</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Syneixa</h2>
+    <p>Syneixa is an Egyptian software company based in Port Said, building AI tools for customer service in local businesses. Our first product is for restaurants, with a clinic edition (appointments, patient records and online payments) built on the same platform.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="facts">
+      <li><strong>Business name:</strong> Syneixa</li>
+      <li><strong>Address:</strong> 16A Bilal Ibn Rabah St., Al-Zohour, Port Said, Egypt</li>
+      <li><strong>Phone:</strong> <span dir="ltr">+20 111 524 8747</span></li>
+      <li><strong>Email:</strong> <a href="mailto:info@syneixa.com">info@syneixa.com</a></li>
+      <li><strong>Dashboard:</strong> <a href="https://app.syneixa.com/">app.syneixa.com</a></li>
+    </ul>
+  </section>
+
+  <footer>&copy; Syneixa. All rights reserved. &middot; <a href="/terms/">Terms</a> &middot; <a href="/refund/">Refund</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/">العربية</a></footer>
+</div>
+</body>
+</html>
